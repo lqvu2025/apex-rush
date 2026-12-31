@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <title>Apex Rush</title>
-<meta name="description" content="Game đua xe 3D chạy ngay trên trình duyệt: 7 xe, 7 map, drift, nitro và hư hỏng khi va chạm.">
+<meta name="description" content="Game đua xe 3D chạy ngay trên trình duyệt: 17 xe, 7 map, drift, nitro và hư hỏng khi va chạm.">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png">
 <meta name="theme-color" content="#0a1013"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Apex Rush">
 <meta property="og:title" content="Apex Rush"><meta property="og:description" content="Game đua xe 3D chơi ngay trên trình duyệt."><meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23c8922e'/><path d='M6 25 14 7h4l8 18h-5l-5-12-5 12z' fill='white'/></svg>">
-  <script type="module" crossorigin src="./assets/index-Cuozm203.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CNI27pSV.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23c8922e'/><path d='M6 25 14 7h4l8 18h-5l-5-12-5 12z' fill='white'/></svg>">
+  <script type="module" crossorigin src="./assets/index-CiHJjRpb.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DjMh2AcT.css">
 </head>
 <body class="menu">
 <canvas id="c"></canvas>
@@ -36,8 +36,8 @@
   <button data-k="nitro" class="n">NITRO</button><button data-k="hand" class="h">DRIFT</button><button data-k="brake" class="b">PHANH</button><button data-k="gas" class="g">GA</button>
 </div>
 <div id="rot"><svg viewBox="0 0 64 64" width="92" height="92" aria-hidden="true"><rect x="21" y="8" width="22" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M12 44a24 24 0 0 0 20 14M12 44l-3 8M12 44l8 1" fill="none" stroke="#f0c45a" stroke-width="3" stroke-linecap="round"/></svg><p>Xoay ngang máy để chơi</p></div>
-<section id="pause" hidden><div class="card"><h2>Tạm dừng</h2><div class="btns"><button id="resume" class="go">Chạy tiếp</button><button id="restart">Đua lại</button><button id="fix">Sửa xe</button><button id="quit">Về menu</button></div><div class="keys" id="keys"></div><label>Âm lượng <input type="range" id="vol" min="0" max="1" step="0.05"></label></div></section>
+<section id="pause" hidden><div class="card"><h2>Tạm dừng</h2><div class="btns"><button id="resume" class="go">Chạy tiếp</button><button id="restart">Đua lại</button><button id="fix">Sửa xe</button><button id="quit">Về menu</button></div><div class="keys" id="keys"></div><label>Âm lượng <input type="range" id="vol" min="0" max="1" step="0.05"></label><p class="cred">Mẫu xe (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, đã chỉnh sửa): Vesper GT từ <a href="https://sketchfab.com/3d-models/generic-sport-coupe-car-820a13c4831c41959ce75e6c2014e882" target="_blank" rel="noopener noreferrer">Generic Sport Coupé Car</a> và Kestrel S từ <a href="https://sketchfab.com/3d-models/mmc-generic-small-suv-car-5db696c6ed5d4bdc87905c1040fa072a" target="_blank" rel="noopener noreferrer">MMC Generic Small SUV Car</a> của MMC Works; Goblin V12 từ <a href="https://sketchfab.com/3d-models/fictional-supercar-v12-goblin-0a20e49ad5774d778567cb5c3f345786" target="_blank" rel="noopener noreferrer">Fictional supercar - V12 Goblin</a> của ollitei.</p></div></section>
 <section id="result" hidden><div class="card"><h2 id="rtitle"></h2><ol id="rlist"></ol><p id="rinfo"></p><div class="btns"><button id="again" class="go">Đua lại</button><button id="rquit">Về menu</button></div></div></section>
-<section id="load" hidden><h2 id="lname"></h2><p id="ldesc"></p><div class="bar"><i id="lbar"></i></div><p id="lstep"></p></section>
+<section id="load" hidden><h2 id="lname"></h2><p id="ldesc"></p><div class="bar"><i id="lbar"></i></div><p id="lstep"></p></section>
 </body>
 </html>

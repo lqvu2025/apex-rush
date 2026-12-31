@@ -1,0 +1,19 @@
+Apex Rush - ghi công tài nguyên bên ngoài
+
+Vesper GT (cars/vesper.bin)
+  Dựa trên "Generic Sport Coupé Car" của MMC Works (Márcio Meireles, https://sketchfab.com/marciomeireles)
+  Nguồn: https://sketchfab.com/3d-models/generic-sport-coupe-car-820a13c4831c41959ce75e6c2014e882
+  Giấy phép: Creative Commons Attribution 4.0 (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/
+  Đã chỉnh sửa: bỏ texture, thay vật liệu, đổi nội thất, giảm số tam giác, nén, thêm biển số, chữ và ống xả.
+
+Goblin V12 (cars/goblin.bin)
+  Dựa trên "Fictional supercar - V12 Goblin" của ollitei (https://sketchfab.com/ollitei)
+  Nguồn: https://sketchfab.com/3d-models/fictional-supercar-v12-goblin-0a20e49ad5774d778567cb5c3f345786
+  Giấy phép: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  Đã chỉnh sửa: đổi tỉ lệ, bỏ texture, huy hiệu và khoang trong, thay vật liệu, giảm số tam giác, nén, thêm biển số và nội thất.
+
+Kestrel S (cars/kestrel.bin)
+  Dựa trên "MMC Generic Small SUV Car" của MMC Works (https://sketchfab.com/mmcworks)
+  Nguồn: https://sketchfab.com/3d-models/mmc-generic-small-suv-car-5db696c6ed5d4bdc87905c1040fa072a
+  Giấy phép: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  Đã chỉnh sửa: đổi tỉ lệ, bỏ texture và máy móc, thay vật liệu, đổi nội thất, giảm số tam giác, nén, thêm biển số và chữ.
